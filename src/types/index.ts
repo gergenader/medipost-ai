@@ -45,25 +45,22 @@ export type ScheduledPostStatus =
 // Broker Profile
 // ---------------------------------------------------------------------------
 
-export type BrandColors = {
-  primary: string;
-  secondary: string;
-  accent: string;
-};
-
 export type BrokerProfile = {
   id: string;
+  user_id: string;
   name: string;
   email: string;
-  npn: string;
-  phone: string;
+  npn: string | null;
+  phone: string | null;
   headshot_url: string | null;
   service_areas: string[];
   plan_carriers: string[];
-  brand_colors: BrandColors;
+  brand_primary: string;
+  brand_secondary: string;
+  brand_accent: string;
   logo_url: string | null;
   tone_preference: TonePreference;
-  disclaimer_text: string;
+  disclaimer_text: string | null;
   workspace_id: string;
   created_at: string;
   updated_at: string;
